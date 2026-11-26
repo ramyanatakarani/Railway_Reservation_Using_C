@@ -1,0 +1,11 @@
+1001 sravanthi 23 nellore tirupathi 6 upper
+1002 ramya 21 sangam banglore 1 Lower
+1003 sonu 19 sangam chittor 2 Lower
+1004 lakshmi 65 sangam banglore 3 Lower
+1006 Kiran 28 sangam banglore 8 upper
+1008 Divya 67 nellore chittor 5 Lower
+1009 sreeya 21 nellore banglore 9 upper
+1010 jaya 45 nellore tirupathi 10 upper
+1011 reenu 23 sangam tirupathi 7 upper
+1013 priya 67 sangam nellore 5 Lower
+1012 kiran 89 sangam chittor 4 Lower
